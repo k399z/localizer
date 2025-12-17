@@ -1,0 +1,4 @@
+source;share/Aruco-localizer/local_setup.bash
+source;share/Aruco-localizer/local_setup.dsv
+source;share/Aruco-localizer/local_setup.sh
+source;share/Aruco-localizer/local_setup.zsh

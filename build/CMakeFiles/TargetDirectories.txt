@@ -1,0 +1,10 @@
+/mnt/src/Aruco-localizer/build/CMakeFiles/uninstall.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/Aruco-localizer_uninstall.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/aruco_detector.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/test.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/edit_cache.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/rebuild_cache.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/list_install_components.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/install.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/install/local.dir
+/mnt/src/Aruco-localizer/build/CMakeFiles/install/strip.dir
